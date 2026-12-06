@@ -140,6 +140,12 @@ public sealed class WheelWindow : Window
         _root.Children.Add(disc);
         _root.Children.Add(_petals);
         _root.Children.Add(centerPill);
+        _root.Children.Add(new TextBlock
+        {
+            Text = "yaz.salaq", FontFamily = Theme.Font, FontSize = 9, FontWeight = FontWeights.Medium,
+            Foreground = Theme.Muted, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Bottom,
+            Margin = new Thickness(0, 0, 0, 1), IsHitTestVisible = false,
+        });
         _root.RenderTransform = _scale;
         _root.AllowDrop = true;
         _root.DragEnter += (_, e) => OnDrag(e, entering: true);

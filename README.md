@@ -9,6 +9,8 @@
   <b>English</b> · <a href="README.ar.md">العربية</a>
 </p>
 
+<p align="center"><a href="https://yazan10.github.io/YA-Tahwel/">YA Tahwel application downloads · تنزيل تطبيق YA Tahwel</a></p>
+
 <p align="center">
   <a href="https://www.youtube.com/@motalim-ai?sub_confirmation=1"><img alt="Subscribe to Motalim on YouTube" src="https://img.shields.io/badge/YouTube-Subscribe%20to%20Motalim-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
@@ -64,20 +66,15 @@ Requires macOS 14 Sonoma or later on Apple silicon.
 
 ### Windows
 
-1. Download the installer for your PC from the latest release:
-   - **[Adawat-Setup-x64.exe](https://github.com/motalim-ai/adawat/releases/latest/download/Adawat-Setup-x64.exe)** for most PCs (Intel or AMD).
-   - **[Adawat-Setup-arm64.exe](https://github.com/motalim-ai/adawat/releases/latest/download/Adawat-Setup-arm64.exe)** for ARM PCs (Snapdragon, Surface Pro X…).
+1. Download **[YA-Tahwel-1.2.0-x64.msi](https://github.com/motalim-ai/adawat/releases/latest/download/YA-Tahwel-1.2.0-x64.msi)** for 64-bit Intel/AMD PCs.
 
    Not sure? Open **Settings → System → About** and look at **System type**.
-2. Open the installer. If Windows shows *Windows protected your PC*, press **More info**, then **Run anyway**.
-   If your browser says the file is not commonly downloaded, choose **Keep**.
-3. Pick **العربية** or **English**, then **Next** and **Install**. No administrator password is needed: Adawat
-   installs for your account only.
-4. Adawat starts next to the clock (look under the **^** arrow if the icon is hidden). The welcome guide lets you
+2. Open the MSI and follow the setup steps. It installs for your account without requiring administrator access.
+3. Launch **YA Tahwel** from the Start menu. The welcome guide lets you
    practice once.
 
-**Why does Windows warn?** The installer is not code-signed yet, so SmartScreen does not know it. The app is open
-source, and the SHA-256 of each installer is listed in the release notes.
+The MSI is not code-signed. Windows may show a publisher warning. To remove the app, use **Settings → Apps → YA Tahwel**,
+the **Uninstall YA Tahwel** Start menu shortcut, or the included `Uninstall YA Tahwel.cmd` file.
 
 Requires Windows 10 (version 1809) or Windows 11, 64-bit. Remove it any time from **Settings → Apps**.
 
@@ -244,11 +241,10 @@ The Windows app is in `windows/`, written in C# with .NET 10 and WPF. It builds 
 ```bash
 windows/tools/fetch-ffmpeg.sh                                   # the pinned GPL ffmpeg for x64 and ARM64
 dotnet build windows/src/Adawat.App/Adawat.App.csproj -c Release
-windows/tools/build-installer.sh                                # Adawat-Setup-x64.exe and Adawat-Setup-arm64.exe
+windows/tools/build-msi.sh                                      # per-user YA-Tahwel-<version>-x64.msi + uninstall helper
 ```
 
-`build-installer.sh` publishes both versions and compiles `windows/installer/Adawat.iss` with
-[Inno Setup 6](https://jrsoftware.org/isinfo.php) on a Windows machine it reaches over SSH (`ADAWAT_WIN_HOST`).
+`build-msi.sh` publishes Windows x64 and builds a per-user MSI with `msitools` (`wixl`). Install `msitools` and Python 3 before running the script.
 `adawat-cli` runs any wheel choice from the command line, for testing: `adawat-cli list photo.jpg`,
 `adawat-cli run image.webp photo.jpg`.
 

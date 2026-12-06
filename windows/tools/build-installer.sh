@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Builds Adawat-Setup-<arch>.exe for Windows ARM64 and x64.
+# Builds YA-Tahwel-Setup-<arch>.exe for Windows ARM64 and x64.
 #   windows/tools/build-installer.sh [arm64] [x64]      (default: both)
 # The app is published here with the .NET SDK; the installer is compiled by Inno Setup 6 on a Windows machine reached
 # over SSH (ADAWAT_WIN_HOST, default "adawat-win"), and the finished setups come back to windows/build/installer.
@@ -25,7 +25,7 @@ for arch in $ARCHES; do
     # adawat-cli also builds for Linux, so the Windows framework is named.
     dotnet publish src/$p/$p.csproj -f net10.0-windows10.0.22621.0 -c Release -r win-$arch --self-contained -p:DebugType=none -o $out 2>&1 | grep -E " error " | sed 's| \[/.*||' || true
   done
-  [[ -f $out/Adawat.exe && -f $out/adawat-cli.exe ]] || { echo "Publish failed for $arch"; exit 1; }
+  [[ -f $out/YA-Tahwel.exe && -f $out/adawat-cli.exe ]] || { echo "Publish failed for $arch"; exit 1; }
   mkdir -p $out/tools
   cp build/ffmpeg/win-$arch/ffmpeg.exe $out/tools/
   cp build/ffmpeg/win-$arch/LICENSE.txt $out/tools/ffmpeg-LICENSE.txt
@@ -33,7 +33,7 @@ for arch in $ARCHES; do
   scp -q -r $out $HOST:"C:/Adawat/pkg/windows/build/publish/"
   echo "Compiling the $arch installer…"
   ssh $HOST "& \"\$env:LOCALAPPDATA\\Programs\\Inno Setup 6\\ISCC.exe\" /Q /DArch=$arch /DAppVersion=$VERSION /DSource=$REMOTE\\windows\\build\\publish\\app-$arch $REMOTE\\windows\\installer\\Adawat.iss; if (\$LASTEXITCODE) { exit \$LASTEXITCODE }"
-  scp -q $HOST:"C:/Adawat/pkg/windows/build/installer/Adawat-Setup-$arch.exe" build/installer/
-  ls -la build/installer/Adawat-Setup-$arch.exe
+  scp -q $HOST:"C:/Adawat/pkg/windows/build/installer/YA-Tahwel-Setup-$arch.exe" build/installer/
+  ls -la build/installer/YA-Tahwel-Setup-$arch.exe
 done
-(cd build/installer && shasum -a 256 Adawat-Setup-*.exe)
+(cd build/installer && shasum -a 256 YA-Tahwel-Setup-*.exe)

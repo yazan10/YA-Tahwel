@@ -23,7 +23,7 @@ public static class SettingsWindow
     public static ToolWindow Make()
     {
         var settings = Settings.Current;
-        var window = new ToolWindow("Adawat Settings", 460);
+        var window = new ToolWindow("YA Tahwel Settings", 460);
         var stack = new StackPanel();
         void Section(string title) { stack.Children.Add(UI.Text(title, 12, FontWeight.SemiBold, Look.Muted).Pad(0, 6)); }
         void Save() => settings.Save();

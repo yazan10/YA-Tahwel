@@ -64,7 +64,7 @@ final class StatusBarController: NSObject, NSMenuDelegate {
         menu.addItem(action("Welcome Guide…", #selector(showWelcome), key: ""))
         menu.addItem(action("Settings…", #selector(showSettings), key: ","))
         menu.addItem(.separator())
-        menu.addItem(action("Quit Adawat", #selector(quit), key: "q"))
+        menu.addItem(action("Quit YA Tahwel", #selector(quit), key: "q"))
     }
 
     private func action(_ title: String, _ selector: Selector, key: String) -> NSMenuItem {

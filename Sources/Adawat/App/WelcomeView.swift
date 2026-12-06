@@ -133,7 +133,7 @@ struct WelcomeView: View {
         VStack(spacing: 18) {
             Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 128, height: 128)
                 .shadow(color: Theme.accent.opacity(0.25), radius: 16, y: 8)
-            Text(L10n.t("Welcome to Adawat")).font(.system(size: 28, weight: .bold))
+            Text(L10n.t("Welcome to YA Tahwel")).font(.system(size: 28, weight: .bold))
             Text(L10n.t("Convert, compress and edit any file while you drag it. Everything stays on your Mac."))
                 .font(.system(size: 14)).foregroundStyle(Theme.muted).multilineTextAlignment(.center).frame(width: 380)
         }

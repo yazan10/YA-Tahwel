@@ -143,6 +143,12 @@ public sealed class WheelWindow : Window
         _root.Children.Add(disc);
         _root.Children.Add(_petals);
         _root.Children.Add(centerPill);
+        _root.Children.Add(new TextBlock
+        {
+            Text = "yaz.salaq", FontFamily = Look.Font, FontSize = 9, FontWeight = FontWeight.Medium,
+            Foreground = Look.Muted, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Bottom,
+            Margin = new Thickness(0, 0, 0, 1), IsHitTestVisible = false,
+        });
         _root.RenderTransformOrigin = RelativePoint.Center;
         _root.RenderTransform = TransformOperations.Parse("scale(0.9)");
         _root.Transitions =

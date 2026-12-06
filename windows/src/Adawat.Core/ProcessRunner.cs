@@ -6,7 +6,7 @@ namespace Adawat.Core;
 /// <summary>Runs the bundled command-line tools (ffmpeg, ffprobe) and finds them.</summary>
 public static class ProcessRunner
 {
-    /// <summary>tools\ next to Adawat.exe (tools/ next to the Linux app), then the PATH.</summary>
+    /// <summary>tools\ next to YA-Tahwel.exe (tools/ next to the Linux app), then the PATH.</summary>
     public static string? Find(string name)
     {
         var exe = !OperatingSystem.IsWindows() || name.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) ? name : name + ".exe";

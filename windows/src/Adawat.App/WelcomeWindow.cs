@@ -31,7 +31,7 @@ public static class WelcomeWindow
 
     public static ToolWindow Make(int startPage)
     {
-        var window = new ToolWindow("Welcome to Adawat", 580);
+        var window = new ToolWindow("Welcome to YA Tahwel", 580);
         var page = startPage;
         var host = new ContentControl { Height = 380 };
         var dots = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
@@ -85,7 +85,7 @@ public static class WelcomeWindow
     private static UIElement Intro()
     {
         var icon = new Image { Source = new BitmapImage(new Uri("pack://application:,,,/Assets/AppIcon-256.png")), Width = 112, Height = 112, Margin = new Thickness(0, 0, 0, 18) };
-        var title = UI.Text("Welcome to Adawat", 26, FontWeights.Bold);
+        var title = UI.Text("Welcome to YA Tahwel", 26, FontWeights.Bold);
         title.FontFamily = Theme.Display;
         var text = UI.Text("Convert, compress and edit any file while you drag it. Everything stays on your PC.", 14, color: Theme.Muted, wrap: true);
         text.TextAlignment = TextAlignment.Center;

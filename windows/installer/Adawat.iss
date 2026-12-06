@@ -14,17 +14,17 @@
 
 [Setup]
 AppId={{1243CFE4-04B5-4D94-80A5-58DAE3617C98}
-AppName=Adawat
+AppName=YA Tahwel
 AppVersion={#AppVersion}
-AppVerName=Adawat {#AppVersion}
+AppVerName=YA Tahwel {#AppVersion}
 AppPublisher=Motalim
 AppPublisherURL=https://www.youtube.com/@motalim-ai
 AppSupportURL=https://github.com/motalim-ai/adawat/issues
 AppUpdatesURL=https://github.com/motalim-ai/adawat/releases
 AppCopyright=Motalim · GPL v3
 VersionInfoVersion={#AppVersion}
-DefaultDirName={autopf}\Adawat
-DefaultGroupName=Adawat
+DefaultDirName={autopf}\YA Tahwel
+DefaultGroupName=YA Tahwel
 DisableProgramGroupPage=yes
 DisableDirPage=auto
 PrivilegesRequired=lowest
@@ -32,11 +32,11 @@ PrivilegesRequired=lowest
 SetupIconFile=..\assets\Adawat.ico
 WizardImageFile=wizard-side-100.bmp,wizard-side-150.bmp,wizard-side-200.bmp
 WizardSmallImageFile=wizard-corner-100.bmp,wizard-corner-150.bmp,wizard-corner-200.bmp
-UninstallDisplayIcon={app}\Adawat.exe
-UninstallDisplayName=Adawat
+UninstallDisplayIcon={app}\YA-Tahwel.exe
+UninstallDisplayName=YA Tahwel
 OutputDir=..\build\installer
 ; A fixed name keeps the "latest release" download links valid from one version to the next.
-OutputBaseFilename=Adawat-Setup-{#Arch}
+OutputBaseFilename=YA-Tahwel-Setup-{#Arch}
 Compression=lzma2/ultra64
 SolidCompression=yes
 LZMAUseSeparateProcess=yes
@@ -83,18 +83,18 @@ Type: files; Name: "{app}\*.pdb"
 Type: files; Name: "{app}\Microsoft.Web.WebView2.*.xml"
 
 [Icons]
-Name: "{autoprograms}\Adawat"; Filename: "{app}\Adawat.exe"
-Name: "{autodesktop}\Adawat"; Filename: "{app}\Adawat.exe"; Tasks: desktopicon
+Name: "{autoprograms}\YA Tahwel"; Filename: "{app}\YA-Tahwel.exe"
+Name: "{autodesktop}\YA Tahwel"; Filename: "{app}\YA-Tahwel.exe"; Tasks: desktopicon
 
 [Registry]
 ; The same value the app's own "Start Adawat when Windows starts" setting writes.
-Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "Adawat"; ValueData: """{app}\Adawat.exe"""; Tasks: startup; Flags: uninsdeletevalue
+Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "YA Tahwel"; ValueData: """{app}\YA-Tahwel.exe"""; Tasks: startup; Flags: uninsdeletevalue
 
 [Run]
-Filename: "{app}\Adawat.exe"; Description: "{cm:Launch}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\YA-Tahwel.exe"; Description: "{cm:Launch}"; Flags: nowait postinstall skipifsilent
 
 [UninstallRun]
-Filename: "{sys}\taskkill.exe"; Parameters: "/im Adawat.exe /f"; Flags: runhidden; RunOnceId: "StopAdawat"
+Filename: "{sys}\taskkill.exe"; Parameters: "/im YA-Tahwel.exe /f"; Flags: runhidden; RunOnceId: "StopYATahwel"
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}"
@@ -105,7 +105,7 @@ function PrepareToInstall(var NeedsRestart: Boolean): String;
 var
   Code: Integer;
 begin
-  Exec(ExpandConstant('{sys}\taskkill.exe'), '/f /im Adawat.exe', '', SW_HIDE, ewWaitUntilTerminated, Code);
+  Exec(ExpandConstant('{sys}\taskkill.exe'), '/f /im YA-Tahwel.exe', '', SW_HIDE, ewWaitUntilTerminated, Code);
   Exec(ExpandConstant('{sys}\taskkill.exe'), '/f /im adawat-cli.exe', '', SW_HIDE, ewWaitUntilTerminated, Code);
   Sleep(500);
   Result := '';

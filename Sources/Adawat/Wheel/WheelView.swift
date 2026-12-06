@@ -16,6 +16,11 @@ struct WheelView: View {
             }
             .shadow(color: Theme.shadow, radius: 8, y: 5)
             centerLabel
+            Text("yaz.salaq")
+                .font(Theme.rounded(9, .medium))
+                .foregroundStyle(.secondary)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
+                .padding(.bottom, 1)
         }
         .frame(width: size, height: size)
         .environment(\.colorScheme, .light)

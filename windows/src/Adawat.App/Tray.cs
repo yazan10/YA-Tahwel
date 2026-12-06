@@ -48,7 +48,7 @@ public sealed class Tray : IDisposable
         menu.Items.Add(Item("Welcome Guide…", WelcomeWindow.Present, ""));
         menu.Items.Add(Item("Settings…", SettingsWindow.Present, ""));
         menu.Items.Add(new Separator());
-        menu.Items.Add(Item("Exit Adawat", () => Application.Current.Shutdown(), ""));
+        menu.Items.Add(Item("Exit YA Tahwel", () => Application.Current.Shutdown(), ""));
         menu.Opened += (_, _) => closeFloats.IsEnabled = Floats.Any;
         return menu;
     }

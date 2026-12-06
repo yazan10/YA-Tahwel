@@ -18,7 +18,7 @@ STATIC = {
     "Untitled": "بدون عنوان", "Adawat": "أدوات",
     # Menu bar and settings
     "New Float": "Float جديد", "Close All Floats": "إغلاق كل الـ Floats", "Welcome Guide…": "دليل البداية…",
-    "Settings…": "الإعدادات…", "Quit Adawat": "إنهاء أدوات", "Adawat Settings": "إعدادات تطبيق أدوات",
+    "Settings…": "الإعدادات…", "Quit YA Tahwel": "إنهاء YA Tahwel", "YA Tahwel Settings": "إعدادات YA Tahwel",
     "Adawat — drag files, then press a modifier key": "أدوات — اسحب الملفات ثم اضغط مفتاحًا",
     "Shortcuts while dragging": "الاختصارات أثناء السحب",
     "Drag files anywhere, then press the key to open its wheel right away.": "اسحب الملفات من أي مكان، ثم اضغط المفتاح لتظهر عجلته فورًا.",
@@ -30,7 +30,7 @@ STATIC = {
     "Not found — brew install ffmpeg": "غير موجود — brew install ffmpeg", "Language": "اللغة",
     "Option": "Option", "Control": "Control", "Shift": "Shift", "Command": "Command", "Fn": "Fn",
     # Welcome
-    "Welcome to Adawat": "أهلًا بك في أدوات",
+    "Welcome to YA Tahwel": "أهلًا بك في YA Tahwel",
     "Convert, compress and edit any file while you drag it. Everything stays on your Mac.": "حوّل واضغط وعدّل أي ملف وأنت تسحبه. كل شيء يتم على جهازك.",
     "Try it now": "جرّبها الآن", "Step 1. Drag the photo.": "الخطوة 1: اسحب الصورة.",
     "Step 2. While dragging, press a key.": "الخطوة 2: أثناء السحب، اضغط مفتاحًا.", "Drag this file": "اسحب هذا الملف",
@@ -283,7 +283,7 @@ WINDOWS_STATIC = {
     "Microsoft PowerPoint is needed for this file.": "يلزم Microsoft PowerPoint لهذا الملف.",
     "Microsoft Excel is needed for this file.": "يلزم Microsoft Excel لهذا الملف.",
     "Pages, Keynote and Numbers files are not supported on Windows.": "ملفات Pages و Keynote و Numbers غير مدعومة على Windows.",
-    "Exit": "خروج", "Exit Adawat": "إنهاء أدوات",
+    "Exit": "خروج", "Exit YA Tahwel": "إنهاء YA Tahwel",
     "Convert, compress and edit any file while you drag it. Everything stays on your PC.": "حوّل واضغط وعدّل أي ملف وأنت تسحبه. كل شيء يتم على جهازك.",
     "Something went wrong: ": "حدث خطأ: ", "Create QR Code…": "إنشاء رمز QR…",
     "Move up": "تحريك لأعلى", "Move down": "تحريك لأسفل", "Fewer": "أقل", "More": "أكثر",

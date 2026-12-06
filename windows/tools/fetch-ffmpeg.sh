@@ -4,9 +4,9 @@
 #   windows/tools/fetch-ffmpeg.sh   → windows/build/ffmpeg/{win-arm64,win-x64}/{ffmpeg,ffprobe}.exe
 set -euo pipefail
 cd "$(dirname "$0")/.."
-TAG=autobuild-2026-10-18-13-01
-VERSION=n8.1.3-18-g46d899d7a0
-BASE="https://github.com/BtbN/FFmpeg-Builds/releases/download/$TAG"
+TAG=autobuild-2026-11-28-13-45
+VERSION=n8.1.3-1004-g8524289d26
+BASE="https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/$TAG"
 OUT=build/ffmpeg
 mkdir -p "$OUT"
 for pair in winarm64:win-arm64 win64:win-x64; do

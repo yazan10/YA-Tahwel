@@ -54,6 +54,7 @@ import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.runtime.CompositionLocalProvider
 import com.motalim.adawat.core.L10n
 import com.motalim.adawat.core.Operation
@@ -215,6 +216,13 @@ fun Wheel(
                     modifier = Modifier.widthIn(max = (64 * px).dp),
                 )
             }
+            Text(
+                text = "yaz.salaq",
+                modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 1.dp),
+                color = Look.Muted,
+                fontSize = 9.sp,
+                fontWeight = FontWeight.Medium,
+            )
         }
     }
 }

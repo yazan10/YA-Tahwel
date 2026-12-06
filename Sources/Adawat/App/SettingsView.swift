@@ -11,7 +11,7 @@ final class SettingsController {
         if window == nil {
             let window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 460, height: 520),
                                   styleMask: [.titled, .closable], backing: .buffered, defer: false)
-            window.title = "Adawat Settings"
+            window.title = "YA Tahwel Settings"
             window.isReleasedWhenClosed = false
             window.contentView = NSHostingView(rootView: SettingsView().environment(\.layoutDirection, L10n.direction))
             window.center()

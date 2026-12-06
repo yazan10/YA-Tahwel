@@ -52,8 +52,8 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>CFBundleName</key><string>Adawat</string>
-    <key>CFBundleDisplayName</key><string>Adawat</string>
+    <key>CFBundleName</key><string>YA Tahwel</string>
+    <key>CFBundleDisplayName</key><string>YA Tahwel</string>
     <key>CFBundleIdentifier</key><string>app.adawat.mac</string>
     <key>CFBundleExecutable</key><string>Adawat</string>
     <key>LSHasLocalizedDisplayName</key><true/>

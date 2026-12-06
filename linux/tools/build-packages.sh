@@ -18,9 +18,9 @@ for pair in linux-x64:amd64:x86_64 linux-arm64:arm64:aarch64; do
   IFS=: read -r rid debarch appimagearch <<< "$pair"
   publish="build/publish/$rid"
   rm -rf "$publish"
-  "$DOTNET" publish src/Adawat.Linux/Adawat.Linux.csproj -c Release -r "$rid" --self-contained true -p:DebugType=none -o "$publish" -v quiet -nologo
+  "$DOTNET" publish src/Adawat.Linux/Adawat.Linux.csproj -c Release -r "$rid" --self-contained true -p:TargetFrameworks=net10.0 -p:DebugType=none -o "$publish" -v quiet -nologo
   # adawat-cli runs any wheel choice from a terminal; it shares the app's runtime files.
-  "$DOTNET" publish ../windows/src/Adawat.Cli/Adawat.Cli.csproj -f net10.0 -c Release -r "$rid" --self-contained true -p:DebugType=none -o "$publish" -v quiet -nologo
+  "$DOTNET" publish ../windows/src/Adawat.Cli/Adawat.Cli.csproj -f net10.0 -c Release -r "$rid" --self-contained true -p:TargetFrameworks=net10.0 -p:DebugType=none -o "$publish" -v quiet -nologo
   echo "published $rid: $(du -sh "$publish" | cut -f1)"
 
   # .deb and .rpm use the distribution's ffmpeg.
