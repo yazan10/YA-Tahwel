@@ -10,6 +10,7 @@
 </p>
 
 <p align="center"><a href="https://yazan10.github.io/YA-Tahwel/">YA Tahwel application downloads · تنزيل تطبيق YA Tahwel</a></p>
+<p align="center"><a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyazan10%2FYA-Tahwel&amp;output-directory=docs">Deploy the website on Vercel</a></p>
 
 <p align="center">
   <a href="https://www.youtube.com/@motalim-ai?sub_confirmation=1"><img alt="Subscribe to Motalim on YouTube" src="https://img.shields.io/badge/YouTube-Subscribe%20to%20Motalim-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
